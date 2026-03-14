@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virgin5 Cheats</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            overflow-x: hidden;
+            cursor: pointer;
+        }
+
+        /* Overlay für Autoplay-Aktivierung */
+        #enter-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            transition: opacity 0.8s ease;
+        }
+
+        #enter-screen span {
+            font-size: 0.8rem;
+            color: #444;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.3; }
+            50% { opacity: 1; }
+            100% { opacity: 0.3; }
+        }
+
+        /* Haupt-Layout */
+        .container {
+            display: none; /* Wird erst nach Klick sichtbar */
+            width: 95%;
+            max-width: 800px;
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .section-1 { animation-delay: 0.2s; }
+        .section-2 { animation-delay: 0.5s; }
+        .section-3 { animation-delay: 0.8s; }
+
+        h2 {
+            font-size: 0.7rem;
+            font-weight: 400;
+            color: #555;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            letter-spacing: 3px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .full-width {
+            grid-column: span 2;
+        }
+
+        /* Button Styling & Fix gegen Abschneiden */
+        .btn {
+            background-color: #080808;
+            border: 1px solid #1a1a1a;
+            padding: 25px 15px;
+            text-decoration: none;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            min-height: 110px;
+            word-wrap: break-word; /* Erzwingt Umbruch bei extrem langen Wörtern */
+        }
+
+        .btn:hover {
+            background-color: #111;
+            border-color: #ffffff;
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.12);
+            transform: translateY(-4px);
+        }
+
+        .btn .main-text {
+            font-size: 0.95rem; /* Leicht verkleinert für bessere Passform */
+            font-weight: 800;
+            margin-bottom: 6px;
+            display: block;
+            width: 100%;
+            line-height: 1.2;
+            overflow-wrap: anywhere; /* Stellt sicher, dass nichts über den Rand geht */
+        }
+
+        .btn .sub-text {
+            font-size: 0.6rem;
+            color: #555;
+            text-transform: none;
+            letter-spacing: 1px;
+        }
+
+        /* Mobile Optimierung */
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+            .full-width { grid-column: span 1; }
+            .btn { min-height: 90px; }
+        }
+
+        audio { display: none; }
+    </style>
+</head>
+<body onclick="startPage()">
+
+    <div id="enter-screen">
+        <span>CLICK ANYWHERE TO ENTER</span>
+    </div>
+
+    <audio id="bg-audio" loop>
+        <source src="background.mp4" type="audio/mp4">
+    </audio>
+
+    <div class="container" id="main-container">
+        
+        <div class="section section-1">
+            <h2>MY ONLY DISCORD ACCOUNTS</h2>
+            <div class="grid">
+                <a href="https://discord.com/users/1458886826067628145" class="btn" target="_blank">
+                    <span class="main-text">virgin5</span>
+                    <span class="sub-text">ID: 1458886826067628145</span>
+                </a>
+                <a href="https://discord.com/users/1473049273728766034" class="btn" target="_blank">
+                    <span class="main-text">joyful_hare_11055_23235</span>
+                    <span class="sub-text">ID: 1473049273728766034</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="section section-2">
+            <h2>MY ONLY DISCORD SERVER</h2>
+            <div class="grid">
+                <a href="https://discord.gg/BqfNKduyGu" class="btn full-width" target="_blank">
+                    <span class="main-text">JOIN SERVER</span>
+                    <span class="sub-text">Official Community & Support</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="section section-3">
+            <h2>MY ONLY TELEGRAM CREDENTIALS</h2>
+            <div class="grid">
+                <a href="https://t.me/xhioung" class="btn" target="_blank">
+                    <span class="main-text">TELEGRAM CONTACT</span>
+                    <span class="sub-text">Direct Message</span>
+                </a>
+                <a href="https://t.me/boughtsomebitcoin" class="btn" target="_blank">
+                    <span class="main-text">TELEGRAM CHANNEL</span>
+                    <span class="sub-text">Announcements & Stock</span>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function startPage() {
+            // Audio starten
+            const audio = document.getElementById('bg-audio');
+            audio.play().catch(e => console.log("Autoplay blockiert oder Datei fehlt"));
+
+            // Animation: Overlay weg, Inhalt her
+            const overlay = document.getElementById('enter-screen');
+            const main = document.getElementById('main-container');
+
+            overlay.style.opacity = '0';
+            setTimeout(() => {
+                overlay.style.display = 'none';
+                main.style.display = 'block';
+            }, 800);
+
+            // Verhindert, dass die Funktion bei jedem Klick erneut feuert
+            document.body.onclick = null;
+        }
+    </script>
+
+</body>
+</html>
